@@ -1,0 +1,14 @@
+Tip | Iznos | Opis | Kategorija
+Prihod | 1500.0 | Plata | Plata
+Rashod | 150.0 | Izlazak | Zabava
+
+Ukupni prihodi: 1500.0
+Ukupni rashodi: 150.0
+Saldo: 1350.0
+
+Ukupni iznos po kategorijama:
+Hrana: 0.0
+Prevoz: 0.0
+Zabava: 150.0
+Ostalo: 0.0
+Racuni: 0.0
